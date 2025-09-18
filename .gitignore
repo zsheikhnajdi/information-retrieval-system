@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (raw/large)
+raw_data/
+collection_original/
+data/*.csv
+data/*.tsv
+data/*.json
+*.sqlite
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
